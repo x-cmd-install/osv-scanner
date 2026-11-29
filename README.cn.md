@@ -14,12 +14,12 @@ x install osv-scanner
 
 ## 代码洞察
 
-合计: **554,117** 行代码（覆盖前 5 种语言、共 **580** 个文件）。
+合计: **554,093** 行代码（覆盖前 5 种语言、共 **580** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Yaml | 449,763 | 74 | 8 | 223 |
-| Go | 35,846 | 2,719 | 4,631 | 216 |
+| Go | 35,822 | 2,720 | 4,630 | 216 |
 | Json | 30,934 | 0 | 1 | 101 |
 | CHeader | 10,975 | 1,955 | 407 | 13 |
 | C | 10,553 | 3,817 | 1,680 | 27 |
@@ -31,8 +31,8 @@ x install osv-scanner
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install osv-scanner
 ## 发布
 
 - **最新版本**: `v2.7.1` (2026-11-09)
-- **最近提交**: 2026-11-23
+- **最近提交**: 2026-11-28
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 11,648 · **Fork**: 874 · **开放 issue**: 621 · **贡献者**: 134
+- **Star**: 11,654 · **Fork**: 876 · **开放 issue**: 621 · **贡献者**: 134
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 2189 · **开放 PR**: 22 · **已关闭 issue**: 521 · **开放 issue**: 100 · **提交数**: 2165
+- **发布数**: 57 · **已合并 PR**: 2190 · **开放 PR**: 22 · **已关闭 issue**: 521 · **开放 issue**: 100 · **提交数**: 2166
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 56 | 16 | 23 | 25 | 65 |
-| last60d | 2026-09-29 | 2 | 101 | 19 | 31 | 29 | 115 |
-| 90d | 2026-08-30 | 3 | 153 | 20 | 42 | 31 | 165 |
-| last180d | 2026-06-01 | 6 | 229 | 20 | 75 | 37 | 231 |
-| 360d | 2025-12-03 | 12 | 541 | 22 | 116 | 41 | 546 |
-| last720d | 2024-12-08 | 27 | 1225 | 22 | 255 | 58 | 1229 |
+| 30d | 2026-10-30 | 1 | 56 | 16 | 22 | 25 | 45 |
+| last60d | 2026-09-30 | 2 | 102 | 19 | 29 | 29 | 104 |
+| 90d | 2026-08-31 | 3 | 150 | 20 | 42 | 31 | 152 |
+| last180d | 2026-06-02 | 6 | 229 | 20 | 74 | 37 | 229 |
+| 360d | 2025-12-04 | 12 | 540 | 22 | 116 | 41 | 532 |
+| last720d | 2024-12-09 | 27 | 1225 | 22 | 253 | 58 | 1230 |
 
 ## Release 资产
 
@@ -78,6 +78,19 @@ x install osv-scanner
 | [osv-scanner_windows_amd64.exe](https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_amd64.exe) | 56.7 MiB | `native/win/x64` |
 | [osv-scanner_windows_arm64.exe](https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_arm64.exe) | 52.2 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/osv-scanner) 上共有 **36** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**26** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.7.1` | ✅ latest |
+| Homebrew | `2.7.1` | ✅ latest |
+| Nix unstable | `2.7.0` | ⚠️ outdated |
+| Void | `2.7.1` | ✅ latest |
+| Alpine edge | `2.7.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.7.1` | ✅ latest |
+
 ## 改进这些数据
 
 osv-scanner 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `osv-scanner` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +100,4 @@ osv-scanner 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261128.yml` · 2026-11-28T07:18:02Z._
+_数据快照: `data/card/261129.yml` · 2026-11-29T06:51:16Z._
