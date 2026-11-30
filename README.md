@@ -14,13 +14,13 @@ x install osv-scanner
 
 ## Code insight
 
-Total: **554,093** lines of code across **580** files in the top 5 languages.
+Total: **556,765** lines of code across **582** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 449,763 | 74 | 8 | 223 |
-| Go | 35,822 | 2,720 | 4,630 | 216 |
-| Json | 30,934 | 0 | 1 | 101 |
+| Yaml | 452,148 | 74 | 8 | 222 |
+| Go | 35,914 | 2,719 | 4,626 | 217 |
+| Json | 31,129 | 0 | 1 | 103 |
 | CHeader | 10,975 | 1,955 | 407 | 13 |
 | C | 10,553 | 3,817 | 1,680 | 27 |
 
@@ -31,8 +31,8 @@ Overall score: **8.6 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.7.1` (2026-11-09)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,654 · **Forks**: 876 · **Open issues**: 621 · **Contributors**: 134
+- **Stars**: 11,660 · **Forks**: 881 · **Open issues**: 622 · **Contributors**: 136
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2190 · **Open PRs**: 22 · **Closed issues**: 521 · **Open issues**: 100 · **Commits**: 2166
+- **Releases**: 57 · **Merged PRs**: 2195 · **Open PRs**: 20 · **Closed issues**: 523 · **Open issues**: 99 · **Commits**: 2171
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 56 | 16 | 22 | 25 | 45 |
-| last60d | 2026-09-30 | 2 | 102 | 19 | 29 | 29 | 104 |
-| 90d | 2026-08-31 | 3 | 150 | 20 | 42 | 31 | 152 |
-| last180d | 2026-06-02 | 6 | 229 | 20 | 74 | 37 | 229 |
-| 360d | 2025-12-04 | 12 | 540 | 22 | 116 | 41 | 532 |
-| last720d | 2024-12-09 | 27 | 1225 | 22 | 253 | 58 | 1230 |
+| 30d | 2026-10-31 | 1 | 61 | 14 | 23 | 24 | 50 |
+| last60d | 2026-10-01 | 2 | 105 | 17 | 31 | 28 | 109 |
+| 90d | 2026-09-01 | 3 | 152 | 18 | 44 | 30 | 157 |
+| last180d | 2026-06-03 | 6 | 234 | 18 | 76 | 36 | 234 |
+| 360d | 2025-12-05 | 12 | 543 | 20 | 117 | 40 | 537 |
+| last720d | 2024-12-10 | 27 | 1228 | 20 | 255 | 57 | 1235 |
 
 ## Release assets
 
@@ -100,4 +100,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T06:51:15Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:36:42Z._
