@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,689 · **Forks**: 883 · **Open issues**: 624 · **Contributors**: 138
+- **Stars**: 11,702 · **Forks**: 883 · **Open issues**: 624 · **Contributors**: 138
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 62 | 13 | 27 | 22 | 55 |
-| last60d | 2026-10-03 | 2 | 110 | 16 | 35 | 26 | 114 |
-| 90d | 2026-09-03 | 3 | 155 | 17 | 48 | 28 | 162 |
-| last180d | 2026-06-05 | 6 | 237 | 17 | 79 | 34 | 239 |
-| 360d | 2025-12-07 | 12 | 545 | 19 | 121 | 38 | 542 |
-| last720d | 2024-12-12 | 27 | 1230 | 19 | 258 | 54 | 1237 |
+| 30d | 2026-11-04 | 1 | 55 | 12 | 11 | 20 | 55 |
+| last60d | 2026-10-05 | 2 | 108 | 16 | 35 | 25 | 114 |
+| 90d | 2026-09-05 | 3 | 150 | 17 | 48 | 28 | 162 |
+| last180d | 2026-06-07 | 6 | 235 | 17 | 79 | 34 | 239 |
+| 360d | 2025-12-09 | 12 | 542 | 19 | 119 | 38 | 542 |
+| last720d | 2024-12-14 | 27 | 1229 | 19 | 258 | 54 | 1236 |
 
 ## Release assets
 
@@ -80,7 +80,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **35** distros on [repology.org](https://repology.org/project/osv-scanner). **9** are ✅ on the latest upstream release, **25** are ⚠️ on an older version.
+Reported by **36** distros on [repology.org](https://repology.org/project/osv-scanner). **9** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -100,4 +100,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:06:53Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:44:10Z._
