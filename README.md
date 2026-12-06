@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,713 · **Forks**: 887 · **Open issues**: 626 · **Contributors**: 139
+- **Stars**: 11,716 · **Forks**: 888 · **Open issues**: 626 · **Contributors**: 139
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2203 · **Open PRs**: 17 · **Closed issues**: 529 · **Open issues**: 97 · **Commits**: 2179
+- **Releases**: 57 · **Merged PRs**: 2203 · **Open PRs**: 18 · **Closed issues**: 529 · **Open issues**: 97 · **Commits**: 2179
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 47 | 9 | 10 | 15 | 58 |
-| last60d | 2026-10-06 | 2 | 111 | 14 | 36 | 26 | 117 |
-| 90d | 2026-09-06 | 3 | 151 | 15 | 49 | 29 | 165 |
-| last180d | 2026-06-08 | 6 | 238 | 15 | 80 | 35 | 242 |
-| 360d | 2025-12-10 | 12 | 545 | 17 | 120 | 39 | 545 |
-| last720d | 2024-12-15 | 27 | 1231 | 17 | 259 | 55 | 1239 |
+| 30d | 2026-11-06 | 1 | 44 | 10 | 10 | 14 | 58 |
+| last60d | 2026-10-07 | 2 | 107 | 15 | 36 | 26 | 117 |
+| 90d | 2026-09-07 | 3 | 149 | 16 | 48 | 28 | 165 |
+| last180d | 2026-06-09 | 6 | 237 | 16 | 80 | 35 | 242 |
+| 360d | 2025-12-11 | 12 | 543 | 18 | 119 | 39 | 545 |
+| last720d | 2024-12-16 | 27 | 1231 | 18 | 258 | 55 | 1239 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:07:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T06:56:10Z._
