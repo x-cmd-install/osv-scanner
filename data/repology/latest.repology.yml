@@ -89,18 +89,6 @@
     - git@rxv.cc
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: osv-scanner
-  visiblename: osv-scanner
-  version: 1.9.1
-  origversion: null
-  status: outdated
-  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
-  maintainers:
-    - stephan@stehessel.de
-    - colin@urandom.co.uk
-  licenses:
-    - Apache-2.0
 - repo: alpine_3_25
   subrepo: community
   srcname: osv-scanner
@@ -166,7 +154,7 @@
   binname: osv-scanner
   visiblename: security/osv-scanner
   version: 2.7.0
-  origversion: 2.7.0_2
+  origversion: 2.7.0_3
   status: outdated
   summary: Vulnerability scanner written in Go which uses the OSV database
   maintainers:
@@ -238,6 +226,18 @@
   srcname: osv-scanner
   visiblename: osv-scanner
   version: 1.7.3
+  origversion: null
+  status: outdated
+  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+  maintainers:
+    - stephan@stehessel.de
+    - colin@urandom.co.uk
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: osv-scanner
+  visiblename: osv-scanner
+  version: 1.9.1
   origversion: null
   status: outdated
   summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
