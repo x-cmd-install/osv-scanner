@@ -14,12 +14,12 @@ x install osv-scanner
 
 ## Code insight
 
-Total: **492,304** lines of code across **583** files in the top 5 languages.
+Total: **492,344** lines of code across **583** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 387,423 | 74 | 8 | 222 |
-| Go | 36,069 | 2,733 | 4,650 | 218 |
+| Go | 36,109 | 2,735 | 4,654 | 218 |
 | Json | 31,231 | 0 | 1 | 103 |
 | CHeader | 10,975 | 1,955 | 407 | 13 |
 | C | 10,553 | 3,817 | 1,680 | 27 |
@@ -31,8 +31,8 @@ Overall score: **8.6 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.7.1` (2026-11-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,753 · **Forks**: 895 · **Open issues**: 627 · **Contributors**: 139
+- **Stars**: 11,759 · **Forks**: 897 · **Open issues**: 629 · **Contributors**: 140
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2212 · **Open PRs**: 15 · **Closed issues**: 529 · **Open issues**: 98 · **Commits**: 2188
+- **Releases**: 57 · **Merged PRs**: 2215 · **Open PRs**: 15 · **Closed issues**: 531 · **Open issues**: 98 · **Commits**: 2191
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 50 | 5 | 8 | 7 | 52 |
-| last60d | 2026-10-11 | 2 | 107 | 10 | 35 | 27 | 106 |
-| 90d | 2026-09-11 | 3 | 142 | 12 | 46 | 29 | 151 |
-| last180d | 2026-06-13 | 6 | 241 | 13 | 77 | 35 | 245 |
-| 360d | 2025-12-15 | 11 | 545 | 15 | 119 | 40 | 542 |
-| last720d | 2024-12-20 | 26 | 1232 | 15 | 255 | 56 | 1240 |
+| 30d | 2026-11-11 | 0 | 51 | 4 | 9 | 8 | 55 |
+| last60d | 2026-10-12 | 2 | 107 | 10 | 37 | 27 | 109 |
+| 90d | 2026-09-12 | 3 | 145 | 12 | 47 | 29 | 154 |
+| last180d | 2026-06-14 | 6 | 243 | 13 | 79 | 35 | 248 |
+| 360d | 2025-12-16 | 11 | 548 | 15 | 121 | 40 | 545 |
+| last720d | 2024-12-21 | 26 | 1235 | 15 | 257 | 56 | 1241 |
 
 ## Release assets
 
@@ -78,19 +78,6 @@ Lowest-scoring checks:
 | [osv-scanner_windows_amd64.exe](https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_amd64.exe) | 56.7 MiB | `native/win/x64` |
 | [osv-scanner_windows_arm64.exe](https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_arm64.exe) | 52.2 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/osv-scanner). **9** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.7.1` | ✅ latest |
-| Homebrew | `2.7.1` | ✅ latest |
-| Nix unstable | `2.7.0` | ⚠️ outdated |
-| Void | `2.7.1` | ✅ latest |
-| Alpine edge | `2.7.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.7.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `osv-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:02:32Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:36:15Z._
