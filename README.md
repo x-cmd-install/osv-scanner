@@ -31,8 +31,8 @@ Overall score: **8.6 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,763 · **Forks**: 898 · **Open issues**: 629 · **Contributors**: 140
+- **Stars**: 11,767 · **Forks**: 900 · **Open issues**: 632 · **Contributors**: 140
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2215 · **Open PRs**: 16 · **Closed issues**: 531 · **Open issues**: 98 · **Commits**: 2191
+- **Releases**: 57 · **Merged PRs**: 2215 · **Open PRs**: 16 · **Closed issues**: 532 · **Open issues**: 100 · **Commits**: 2191
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 49 | 4 | 9 | 8 | 55 |
-| last60d | 2026-10-13 | 1 | 107 | 11 | 37 | 27 | 109 |
-| 90d | 2026-09-13 | 3 | 142 | 13 | 46 | 29 | 154 |
-| last180d | 2026-06-15 | 6 | 242 | 14 | 77 | 35 | 248 |
-| 360d | 2025-12-17 | 11 | 548 | 16 | 120 | 40 | 545 |
-| last720d | 2024-12-22 | 26 | 1235 | 16 | 257 | 56 | 1241 |
+| 30d | 2026-11-13 | 0 | 48 | 4 | 9 | 8 | 38 |
+| last60d | 2026-10-14 | 1 | 107 | 11 | 38 | 29 | 108 |
+| 90d | 2026-09-14 | 3 | 140 | 13 | 47 | 31 | 149 |
+| last180d | 2026-06-16 | 6 | 242 | 14 | 78 | 37 | 242 |
+| 360d | 2025-12-18 | 11 | 548 | 16 | 120 | 42 | 544 |
+| last720d | 2024-12-23 | 26 | 1232 | 16 | 257 | 58 | 1241 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:25:47Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T12:53:49Z._

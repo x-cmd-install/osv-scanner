@@ -31,8 +31,8 @@ x install osv-scanner
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 - **Fuzzing** (0/10) — project is not fuzzed
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
 
@@ -48,22 +48,22 @@ x install osv-scanner
 
 ## 流行度
 
-- **Star**: 11,763 · **Fork**: 898 · **开放 issue**: 629 · **贡献者**: 140
+- **Star**: 11,767 · **Fork**: 900 · **开放 issue**: 632 · **贡献者**: 140
 
 ## 累计统计
 
-- **发布数**: 57 · **已合并 PR**: 2215 · **开放 PR**: 16 · **已关闭 issue**: 531 · **开放 issue**: 98 · **提交数**: 2191
+- **发布数**: 57 · **已合并 PR**: 2215 · **开放 PR**: 16 · **已关闭 issue**: 532 · **开放 issue**: 100 · **提交数**: 2191
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 49 | 4 | 9 | 8 | 55 |
-| last60d | 2026-10-13 | 1 | 107 | 11 | 37 | 27 | 109 |
-| 90d | 2026-09-13 | 3 | 142 | 13 | 46 | 29 | 154 |
-| last180d | 2026-06-15 | 6 | 242 | 14 | 77 | 35 | 248 |
-| 360d | 2025-12-17 | 11 | 548 | 16 | 120 | 40 | 545 |
-| last720d | 2024-12-22 | 26 | 1235 | 16 | 257 | 56 | 1241 |
+| 30d | 2026-11-13 | 0 | 48 | 4 | 9 | 8 | 38 |
+| last60d | 2026-10-14 | 1 | 107 | 11 | 38 | 29 | 108 |
+| 90d | 2026-09-14 | 3 | 140 | 13 | 47 | 31 | 149 |
+| last180d | 2026-06-16 | 6 | 242 | 14 | 78 | 37 | 242 |
+| 360d | 2025-12-18 | 11 | 548 | 16 | 120 | 42 | 544 |
+| last720d | 2024-12-23 | 26 | 1232 | 16 | 257 | 58 | 1241 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ osv-scanner 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:25:48Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T12:53:50Z._
