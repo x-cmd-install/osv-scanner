@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.7.1` (2026-11-09)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,767 · **Forks**: 900 · **Open issues**: 632 · **Contributors**: 140
+- **Stars**: 11,772 · **Forks**: 902 · **Open issues**: 632 · **Contributors**: 140
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2215 · **Open PRs**: 16 · **Closed issues**: 532 · **Open issues**: 100 · **Commits**: 2191
+- **Releases**: 57 · **Merged PRs**: 2219 · **Open PRs**: 17 · **Closed issues**: 532 · **Open issues**: 100 · **Commits**: 2195
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 48 | 4 | 9 | 8 | 38 |
-| last60d | 2026-10-14 | 1 | 107 | 11 | 38 | 29 | 108 |
-| 90d | 2026-09-14 | 3 | 140 | 13 | 47 | 31 | 149 |
-| last180d | 2026-06-16 | 6 | 242 | 14 | 78 | 37 | 242 |
-| 360d | 2025-12-18 | 11 | 548 | 16 | 120 | 42 | 544 |
-| last720d | 2024-12-23 | 26 | 1232 | 16 | 257 | 58 | 1241 |
+| 30d | 2026-11-14 | 0 | 52 | 5 | 9 | 8 | 42 |
+| last60d | 2026-10-15 | 1 | 111 | 12 | 38 | 29 | 112 |
+| 90d | 2026-09-15 | 2 | 143 | 14 | 46 | 31 | 153 |
+| last180d | 2026-06-17 | 6 | 243 | 15 | 78 | 37 | 246 |
+| 360d | 2025-12-19 | 11 | 551 | 17 | 120 | 42 | 548 |
+| last720d | 2024-12-24 | 26 | 1235 | 17 | 257 | 58 | 1237 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:53:49Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:33:20Z._
