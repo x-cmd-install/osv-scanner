@@ -14,12 +14,12 @@ x install osv-scanner
 
 ## Code insight
 
-Total: **494,013** lines of code across **583** files in the top 5 languages.
+Total: **494,275** lines of code across **586** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 388,537 | 74 | 8 | 222 |
-| Go | 36,109 | 2,735 | 4,654 | 218 |
+| Yaml | 388,633 | 74 | 8 | 224 |
+| Go | 36,275 | 2,746 | 4,687 | 219 |
 | Json | 31,786 | 0 | 1 | 103 |
 | CHeader | 10,975 | 1,955 | 407 | 13 |
 | C | 10,553 | 3,817 | 1,680 | 27 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.7.1` (2026-11-09)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-16
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,783 · **Forks**: 904 · **Open issues**: 632 · **Contributors**: 140
+- **Stars**: 11,792 · **Forks**: 906 · **Open issues**: 632 · **Contributors**: 140
 
 ## Totals (cumulative)
 
-- **Releases**: 57 · **Merged PRs**: 2221 · **Open PRs**: 19 · **Closed issues**: 532 · **Open issues**: 100 · **Commits**: 2197
+- **Releases**: 57 · **Merged PRs**: 2223 · **Open PRs**: 19 · **Closed issues**: 538 · **Open issues**: 94 · **Commits**: 2199
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 49 | 7 | 9 | 8 | 44 |
-| last60d | 2026-10-16 | 1 | 113 | 14 | 38 | 29 | 114 |
-| 90d | 2026-09-16 | 2 | 145 | 16 | 45 | 31 | 155 |
-| last180d | 2026-06-18 | 6 | 243 | 17 | 78 | 37 | 248 |
-| 360d | 2025-12-20 | 11 | 553 | 19 | 120 | 42 | 550 |
-| last720d | 2024-12-25 | 26 | 1237 | 19 | 257 | 58 | 1238 |
+| 30d | 2026-11-16 | 0 | 48 | 8 | 10 | 7 | 46 |
+| last60d | 2026-10-17 | 1 | 115 | 15 | 44 | 23 | 116 |
+| 90d | 2026-09-17 | 2 | 147 | 17 | 51 | 25 | 157 |
+| last180d | 2026-06-19 | 5 | 245 | 18 | 83 | 31 | 250 |
+| 360d | 2025-12-21 | 11 | 552 | 19 | 126 | 36 | 552 |
+| last720d | 2024-12-26 | 26 | 1239 | 19 | 263 | 52 | 1240 |
 
 ## Release assets
 
@@ -78,19 +78,6 @@ Lowest-scoring checks:
 | [osv-scanner_windows_amd64.exe](https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_amd64.exe) | 56.7 MiB | `native/win/x64` |
 | [osv-scanner_windows_arm64.exe](https://github.com/google/osv-scanner/releases/download/v2.7.1/osv-scanner_windows_arm64.exe) | 52.2 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/osv-scanner). **9** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.7.1` | ✅ latest |
-| Homebrew | `2.7.1` | ✅ latest |
-| Nix unstable | `2.7.0` | ⚠️ outdated |
-| Void | `2.7.1` | ✅ latest |
-| Alpine edge | `2.7.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.7.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `osv-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:13:23Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:35:36Z._
