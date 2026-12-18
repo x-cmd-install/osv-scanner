@@ -14,12 +14,12 @@ x install osv-scanner
 
 ## Code insight
 
-Total: **494,280** lines of code across **586** files in the top 5 languages.
+Total: **494,330** lines of code across **586** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 388,633 | 74 | 8 | 224 |
-| Go | 36,280 | 2,746 | 4,687 | 219 |
+| Go | 36,330 | 2,750 | 4,696 | 219 |
 | Json | 31,786 | 0 | 1 | 103 |
 | CHeader | 10,975 | 1,955 | 407 | 13 |
 | C | 10,553 | 3,817 | 1,680 | 27 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,805 · **Forks**: 908 · **Open issues**: 632 · **Contributors**: 140
+- **Stars**: 11,817 · **Forks**: 909 · **Open issues**: 633 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2225 · **Open PRs**: 19 · **Closed issues**: 538 · **Open issues**: 94 · **Commits**: 2201
+- **Releases**: 58 · **Merged PRs**: 2226 · **Open PRs**: 20 · **Closed issues**: 539 · **Open issues**: 94 · **Commits**: 2202
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 50 | 8 | 10 | 7 | 48 |
-| last60d | 2026-10-18 | 2 | 114 | 15 | 44 | 23 | 118 |
-| 90d | 2026-09-18 | 3 | 149 | 16 | 51 | 25 | 159 |
-| last180d | 2026-06-20 | 6 | 247 | 18 | 83 | 31 | 252 |
-| 360d | 2025-12-22 | 12 | 553 | 19 | 126 | 36 | 554 |
-| last720d | 2024-12-27 | 27 | 1241 | 19 | 263 | 52 | 1242 |
+| 30d | 2026-11-18 | 1 | 47 | 9 | 11 | 7 | 49 |
+| last60d | 2026-10-19 | 2 | 115 | 16 | 45 | 23 | 119 |
+| 90d | 2026-09-19 | 3 | 150 | 17 | 52 | 25 | 160 |
+| last180d | 2026-06-21 | 6 | 248 | 19 | 84 | 31 | 253 |
+| 360d | 2025-12-23 | 12 | 553 | 20 | 127 | 36 | 555 |
+| last720d | 2024-12-28 | 27 | 1242 | 20 | 264 | 52 | 1243 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T05:27:57Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:52:00Z._
