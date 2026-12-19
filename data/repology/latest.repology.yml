@@ -1,3 +1,25 @@
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: osv-scanner
+  binname: osv-scanner
+  visiblename: osv-scanner
+  version: 2.7.1
+  origversion: 2.7.1-1
+  status: outdated
+  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+  licenses:
+    - Apache-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: osv-scanner
+  binname: osv-scanner
+  visiblename: osv-scanner
+  version: 2.7.1
+  origversion: 2.7.1-1
+  status: outdated
+  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: osv-scanner
@@ -63,6 +85,17 @@
     - git@rxv.cc
   licenses:
     - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: osv-scanner
+  binname: osv-scanner
+  visiblename: osv-scanner
+  version: 2.7.1
+  origversion: 2.7.1-1
+  status: outdated
+  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_23
   subrepo: community
   srcname: osv-scanner
@@ -89,6 +122,18 @@
     - git@rxv.cc
   licenses:
     - Apache-2.0
+- repo: pkgsrc_2026_2
+  srcname: security/osv-scanner
+  binname: osv-scanner
+  visiblename: security/osv-scanner
+  version: 1.9.1
+  origversion: 1.9.1nb15
+  status: outdated
+  summary: Vulnerability scanner written using the OSV project
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - security
 - repo: alpine_3_25
   subrepo: community
   srcname: osv-scanner
@@ -138,7 +183,7 @@
   visiblename: osv-scanner
   version: 2.7.1
   origversion: 2.7.1-1
-  status: newest
+  status: outdated
   summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
   licenses:
     - Apache-2.0
@@ -164,7 +209,7 @@
 - repo: homebrew
   srcname: osv-scanner
   visiblename: osv-scanner
-  version: 2.7.1
+  version: 2.8.0
   origversion: null
   status: newest
   summary: Vulnerability scanner which uses the OSV database
@@ -179,7 +224,7 @@
   srcname: security/osv-scanner
   binname: osv-scanner
   visiblename: osv-scanner
-  version: 2.7.1
+  version: 2.8.0
   origversion: null
   status: newest
   summary: Vulnerability scanner which uses the data provided by https://osv.dev
@@ -189,39 +234,6 @@
     - Apache-2
   categories:
     - security
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: osv-scanner
-  binname: osv-scanner
-  visiblename: osv-scanner
-  version: 2.7.0
-  origversion: 2.7.0-1
-  status: outdated
-  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
-  licenses:
-    - Apache-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: osv-scanner
-  binname: osv-scanner
-  visiblename: osv-scanner
-  version: 2.7.1
-  origversion: 2.7.1-1
-  status: newest
-  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
-  licenses:
-    - Apache-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: osv-scanner
-  binname: osv-scanner
-  visiblename: osv-scanner
-  version: 2.7.1
-  origversion: 2.7.1-1
-  status: newest
-  summary: Vulnerability scanner written in Go which uses the data provided by https://osv.dev
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_24_05
   srcname: osv-scanner
   visiblename: osv-scanner
@@ -348,8 +360,8 @@
     - osv-scanner-debugsource
   visiblename: osv-scanner
   version: 2.7.1
-  origversion: 2.7.1-1.1
-  status: newest
+  origversion: 2.7.1-1.2
+  status: outdated
   summary: Vulnerability scanner written in Go
   licenses:
     - Apache-2.0
@@ -363,25 +375,13 @@
     - osv-scanner-debugsource
   visiblename: osv-scanner
   version: 2.7.1
-  origversion: 2.7.1-103.2
-  status: newest
+  origversion: 2.7.1-103.3
+  status: outdated
   summary: Vulnerability scanner written in Go
   licenses:
     - Apache-2.0
   categories:
     - Unspecified
-- repo: pkgsrc_2026_2
-  srcname: security/osv-scanner
-  binname: osv-scanner
-  visiblename: security/osv-scanner
-  version: 1.9.1
-  origversion: 1.9.1nb15
-  status: outdated
-  summary: Vulnerability scanner written using the OSV project
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - security
 - repo: pkgsrc_2026_3
   srcname: security/osv-scanner
   binname: osv-scanner
@@ -410,7 +410,7 @@
   subrepo: main
   binname: osv-scanner
   visiblename: osv-scanner
-  version: 2.7.1
+  version: 2.8.0
   origversion: null
   status: newest
   licenses:
@@ -432,7 +432,7 @@
   visiblename: osv-scanner
   version: 2.7.1
   origversion: 2.7.1_1
-  status: newest
+  status: outdated
   summary: Vulnerability scanner which uses the data provided by https://osv.dev
   maintainers:
     - pangolin@vivaldi.net
