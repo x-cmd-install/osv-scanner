@@ -43,27 +43,27 @@ x install osv-scanner
 ## 发布
 
 - **最新版本**: `v2.8.0` (2026-12-17)
-- **最近提交**: 2026-12-17
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 11,817 · **Fork**: 909 · **开放 issue**: 633 · **贡献者**: 141
+- **Star**: 11,827 · **Fork**: 910 · **开放 issue**: 634 · **贡献者**: 141
 
 ## 累计统计
 
-- **发布数**: 58 · **已合并 PR**: 2226 · **开放 PR**: 20 · **已关闭 issue**: 539 · **开放 issue**: 94 · **提交数**: 2202
+- **发布数**: 58 · **已合并 PR**: 2229 · **开放 PR**: 18 · **已关闭 issue**: 540 · **开放 issue**: 94 · **提交数**: 2205
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 47 | 9 | 11 | 7 | 49 |
-| last60d | 2026-10-19 | 2 | 115 | 16 | 45 | 23 | 119 |
-| 90d | 2026-09-19 | 3 | 150 | 17 | 52 | 25 | 160 |
-| last180d | 2026-06-21 | 6 | 248 | 19 | 84 | 31 | 253 |
-| 360d | 2025-12-23 | 12 | 553 | 20 | 127 | 36 | 555 |
-| last720d | 2024-12-28 | 27 | 1242 | 20 | 264 | 52 | 1243 |
+| 30d | 2026-11-19 | 1 | 42 | 7 | 12 | 7 | 52 |
+| last60d | 2026-10-20 | 2 | 117 | 14 | 46 | 23 | 122 |
+| 90d | 2026-09-20 | 3 | 153 | 15 | 53 | 25 | 163 |
+| last180d | 2026-06-22 | 6 | 251 | 17 | 85 | 31 | 256 |
+| 360d | 2025-12-24 | 12 | 556 | 18 | 128 | 36 | 558 |
+| last720d | 2024-12-29 | 27 | 1244 | 18 | 265 | 52 | 1246 |
 
 ## Release 资产
 
@@ -78,6 +78,19 @@ x install osv-scanner
 | [osv-scanner_windows_amd64.exe](https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe) | 61.0 MiB | `native/win/x64` |
 | [osv-scanner_windows_arm64.exe](https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe) | 56.2 MiB | `native/win/arm64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/osv-scanner) 上共有 **37** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**33** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.7.1` | ⚠️ outdated |
+| Homebrew | `2.8.0` | ✅ latest |
+| Nix unstable | `2.7.0` | ⚠️ outdated |
+| Void | `2.7.1` | ⚠️ outdated |
+| Alpine edge | `2.7.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.7.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 osv-scanner 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `osv-scanner` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +100,4 @@ osv-scanner 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T04:52:01Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T04:43:18Z._

@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.0` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-19
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,817 · **Forks**: 909 · **Open issues**: 633 · **Contributors**: 141
+- **Stars**: 11,827 · **Forks**: 910 · **Open issues**: 634 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2226 · **Open PRs**: 20 · **Closed issues**: 539 · **Open issues**: 94 · **Commits**: 2202
+- **Releases**: 58 · **Merged PRs**: 2229 · **Open PRs**: 18 · **Closed issues**: 540 · **Open issues**: 94 · **Commits**: 2205
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 47 | 9 | 11 | 7 | 49 |
-| last60d | 2026-10-19 | 2 | 115 | 16 | 45 | 23 | 119 |
-| 90d | 2026-09-19 | 3 | 150 | 17 | 52 | 25 | 160 |
-| last180d | 2026-06-21 | 6 | 248 | 19 | 84 | 31 | 253 |
-| 360d | 2025-12-23 | 12 | 553 | 20 | 127 | 36 | 555 |
-| last720d | 2024-12-28 | 27 | 1242 | 20 | 264 | 52 | 1243 |
+| 30d | 2026-11-19 | 1 | 42 | 7 | 12 | 7 | 52 |
+| last60d | 2026-10-20 | 2 | 117 | 14 | 46 | 23 | 122 |
+| 90d | 2026-09-20 | 3 | 153 | 15 | 53 | 25 | 163 |
+| last180d | 2026-06-22 | 6 | 251 | 17 | 85 | 31 | 256 |
+| 360d | 2025-12-24 | 12 | 556 | 18 | 128 | 36 | 558 |
+| last720d | 2024-12-29 | 27 | 1244 | 18 | 265 | 52 | 1246 |
 
 ## Release assets
 
@@ -78,6 +78,19 @@ Lowest-scoring checks:
 | [osv-scanner_windows_amd64.exe](https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe) | 61.0 MiB | `native/win/x64` |
 | [osv-scanner_windows_arm64.exe](https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe) | 56.2 MiB | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/osv-scanner). **3** are ✅ on the latest upstream release, **33** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.7.1` | ⚠️ outdated |
+| Homebrew | `2.8.0` | ✅ latest |
+| Nix unstable | `2.7.0` | ⚠️ outdated |
+| Void | `2.7.1` | ⚠️ outdated |
+| Alpine edge | `2.7.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.7.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `osv-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +100,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:52:00Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:43:16Z._
