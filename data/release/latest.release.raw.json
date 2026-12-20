@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 23205,
       "digest": "sha256:3164b0bba7b5d277d1ad290a508f054acd2a7b34fec18e5c22b36082af915267",
-      "download_count": 307,
+      "download_count": 424,
       "created_at": "2026-12-17T02:49:29Z",
       "updated_at": "2026-12-17T02:49:29Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/multiple.intoto.jsonl"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 63914528,
       "digest": "sha256:50661472be93586c427e9bcb285663570e1498f1fa6524e3de539cf6fe23b784",
-      "download_count": 176,
+      "download_count": 223,
       "created_at": "2026-12-17T02:48:31Z",
       "updated_at": "2026-12-17T02:48:34Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_darwin_amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 60070594,
       "digest": "sha256:43dae2cfd45e3ccddeef50218a098a89b35e6f72aad500b94095cea58fad3ee8",
-      "download_count": 1830,
+      "download_count": 2607,
       "created_at": "2026-12-17T02:48:31Z",
       "updated_at": "2026-12-17T02:48:34Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_darwin_arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 62714016,
       "digest": "sha256:8ef2f8645e489d8801cfa658c6e7baca2a51e8972170a09e80bedd4ccb768494",
-      "download_count": 21865,
+      "download_count": 33825,
       "created_at": "2026-12-17T02:48:34Z",
       "updated_at": "2026-12-17T02:48:37Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_linux_amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 58523808,
       "digest": "sha256:ec0fa80a543d7d932b9dbc2e8dab5ccf683a10ca236dde51070509bb04a43f63",
-      "download_count": 984,
+      "download_count": 1648,
       "created_at": "2026-12-17T02:48:31Z",
       "updated_at": "2026-12-17T02:48:34Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_linux_arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 554,
       "digest": "sha256:d5b93518d398e6678d53e442c426ca283e0f97c2e444158d6c55c1b84a3c58f9",
-      "download_count": 7535,
+      "download_count": 10163,
       "created_at": "2026-12-17T02:48:35Z",
       "updated_at": "2026-12-17T02:48:35Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_SHA256SUMS"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 63972352,
       "digest": "sha256:ab2fb619a98d3288f99d275e4076054abf70d0acdc79b27a88c083533d2aed47",
-      "download_count": 2232,
+      "download_count": 3152,
       "created_at": "2026-12-17T02:48:35Z",
       "updated_at": "2026-12-17T02:48:37Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_amd64.exe"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 58966016,
       "digest": "sha256:ad51a823ef7550f29cd6d7d31167ee4943e1f97d8acfdcc6864334381aa4fd1e",
-      "download_count": 120,
+      "download_count": 174,
       "created_at": "2026-12-17T02:48:31Z",
       "updated_at": "2026-12-17T02:48:34Z",
       "browser_download_url": "https://github.com/google/osv-scanner/releases/download/v2.8.0/osv-scanner_windows_arm64.exe"
