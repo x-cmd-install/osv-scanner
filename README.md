@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.0` (2026-12-17)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-21
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,832 · **Forks**: 911 · **Open issues**: 634 · **Contributors**: 141
+- **Stars**: 11,841 · **Forks**: 914 · **Open issues**: 634 · **Contributors**: 141
 
 ## Totals (cumulative)
 
-- **Releases**: 58 · **Merged PRs**: 2229 · **Open PRs**: 19 · **Closed issues**: 540 · **Open issues**: 94 · **Commits**: 2205
+- **Releases**: 58 · **Merged PRs**: 2231 · **Open PRs**: 20 · **Closed issues**: 540 · **Open issues**: 94 · **Commits**: 2207
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 40 | 8 | 12 | 7 | 52 |
-| last60d | 2026-10-21 | 2 | 116 | 15 | 46 | 23 | 122 |
-| 90d | 2026-09-21 | 3 | 153 | 16 | 52 | 25 | 163 |
-| last180d | 2026-06-23 | 6 | 250 | 18 | 85 | 31 | 256 |
-| 360d | 2025-12-25 | 12 | 556 | 19 | 128 | 36 | 558 |
-| last720d | 2024-12-30 | 27 | 1244 | 19 | 265 | 52 | 1245 |
+| 30d | 2026-11-21 | 1 | 42 | 10 | 11 | 7 | 41 |
+| last60d | 2026-10-22 | 2 | 112 | 17 | 46 | 23 | 113 |
+| 90d | 2026-09-22 | 3 | 152 | 18 | 52 | 25 | 158 |
+| last180d | 2026-06-24 | 6 | 252 | 19 | 85 | 31 | 258 |
+| 360d | 2025-12-26 | 12 | 558 | 20 | 128 | 36 | 558 |
+| last720d | 2024-12-31 | 27 | 1245 | 20 | 265 | 52 | 1247 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:31:58Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:58:22Z._
