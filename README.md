@@ -31,8 +31,8 @@ Overall score: **8.6 / 10**
 Lowest-scoring checks:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.1` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 11,851 · **Forks**: 915 · **Open issues**: 635 · **Contributors**: 142
+- **Stars**: 11,860 · **Forks**: 919 · **Open issues**: 636 · **Contributors**: 142
 
 ## Totals (cumulative)
 
-- **Releases**: 59 · **Merged PRs**: 2243 · **Open PRs**: 16 · **Closed issues**: 544 · **Open issues**: 91 · **Commits**: 2219
+- **Releases**: 59 · **Merged PRs**: 2244 · **Open PRs**: 17 · **Closed issues**: 544 · **Open issues**: 92 · **Commits**: 2220
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 48 | 7 | 13 | 6 | 53 |
-| last60d | 2026-10-23 | 3 | 124 | 12 | 47 | 20 | 125 |
-| 90d | 2026-09-23 | 4 | 163 | 14 | 56 | 22 | 170 |
-| last180d | 2026-06-25 | 7 | 264 | 15 | 89 | 28 | 270 |
-| 360d | 2025-12-27 | 13 | 570 | 16 | 132 | 33 | 570 |
-| last720d | 2025-01-01 | 28 | 1257 | 16 | 269 | 49 | 1259 |
+| 30d | 2026-11-23 | 2 | 49 | 8 | 11 | 7 | 54 |
+| last60d | 2026-10-24 | 3 | 125 | 13 | 46 | 20 | 126 |
+| 90d | 2026-09-24 | 4 | 163 | 15 | 56 | 23 | 171 |
+| last180d | 2026-06-26 | 7 | 265 | 16 | 89 | 29 | 271 |
+| 360d | 2025-12-28 | 13 | 570 | 17 | 132 | 34 | 571 |
+| last720d | 2025-01-02 | 28 | 1258 | 17 | 269 | 50 | 1260 |
 
 ## Release assets
 
@@ -78,19 +78,6 @@ Lowest-scoring checks:
 | [osv-scanner_windows_amd64.exe](https://github.com/google/osv-scanner/releases/download/v2.8.1/osv-scanner_windows_amd64.exe) | 61.2 MiB | `native/win/x64` |
 | [osv-scanner_windows_arm64.exe](https://github.com/google/osv-scanner/releases/download/v2.8.1/osv-scanner_windows_arm64.exe) | 56.4 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **37** distros on [repology.org](https://repology.org/project/osv-scanner). **4** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.8.0` | ✅ latest |
-| Homebrew | `2.8.0` | ✅ latest |
-| Nix unstable | `2.7.0` | ⚠️ outdated |
-| Void | `2.7.1` | ⚠️ outdated |
-| Alpine edge | `2.7.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.7.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `osv-scanner` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +87,4 @@ Install metadata for osv-scanner lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:16:34Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:37:42Z._
